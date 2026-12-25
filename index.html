@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Vibhanshu Chouhan | Portfolio</title>
+  <meta name="description" content="Portfolio of Vibhanshu Chouhan">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="progress"></div>
+  <header>
+    <a class="logo" href="#home">Vibhanshu Chouhan</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav"><span id="pill"></span>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <div id="dots" aria-label="Section indicators"></div>
+  <div class="light" aria-hidden="true"></div>
+  <canvas id="bolt" aria-hidden="true"></canvas>
+  <div class="shapes" aria-hidden="true"><i></i><i class="hemi"></i><i class="cube"></i><i class="ring"></i><i></i><i class="hemi"></i><i class="cube"></i></div>
+
+  <div id="bird" aria-hidden="true"><svg viewBox="0 0 64 48">
+    <path d="M14 26 L2 18 L6 32 Z" fill="#8f0a1c"/><ellipse cx="30" cy="28" rx="19" ry="13" fill="#d5142b"/>
+    <circle cx="46" cy="19" r="10" fill="#ff2d41"/><path d="M54 17 L64 21 L54 24 Z" fill="#ffc14d"/>
+    <circle cx="49" cy="17" r="2.5" fill="#fff"/><path class="wing" d="M34 25 C24 0 12 4 14 10 C16 20 22 27 34 28 Z" fill="#ff7a86"/>
+  </svg></div>
+
+  <main>
+    <section id="home">
+      <div class="wrap home">
+        <div class="me-photo"><span>profile.jpg</span><img src="image/profile.jpg" alt="Photo of Vibhanshu Chouhan]" decoding="async" onerror="this.remove()"></div>
+        <div>
+        <p>Hello, my name is</p>
+        <h1>Vibhanshu Chouhan</h1>
+        <p class="role">Data Science Student</p>
+        <p>I'm a passionate Data Science student with a strong foundation in Python and Pandas. I'm currently exploring opportunities to apply my skills in a real-world setting.</p>
+        <div class="actions"><a class="btn solid" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="pinned" style="--n:3">
+      <div class="pin"><div class="wrap"><h2>About me</h2><div class="deck">
+<article class="card" tabindex="0"><div class="photo-box"><span>profile.jpg</span><img loading="lazy" decoding="async" src="image/profile.jpg" alt="Who I am" onerror="this.remove()"></div><div><h3>Who I am</h3><p>I'm Vibhanshu Chouhan, a first-year B.Tech CSE (AI & Data Science) student at SATI, Bhopal. I enjoy turning data into insights with Python and Pandas, and I'm building a strong foundation in C, backend development and problem solving through regular coding practice. I'm now looking for a Data Analyst / Data Science internship where I can learn by doing real work and grow my skills.</p><ul class="tags"><li>Data Science</li></ul></div></article>
+<article class="card" tabindex="0"><div class="photo-box"><span>about2.jpg</span><img loading="lazy" decoding="async" src="image/collegepicture1.png" alt="Education" onerror="this.remove()"></div><div><h3>Education</h3><p>B.Tech in Computer Science and Engineering (Data Science), Samrat Ashok Technological Institute, Vidisha.</p><ul class="tags"><li>B.Tech CSE(Artificial Intelligence & Data Science)</li></ul></div></article>
+<article class="card" tabindex="0"><div class="photo-box"><span>about3.jpg</span><img loading="lazy" decoding="async" src="image/intrest.webp" alt="Interests" onerror="this.remove()"></div><div><h3>Interests</h3><p>I love to solve problems and build logics of real life things, these all things give me coding so i love to do programming.</p><ul class="tags"><li>Machine Learning</li><li>Data Analysis</li><li>Web Development</li></ul></div></article>
+      </div></div></div>
+      <b class="step"></b><b class="step"></b><b class="step"></b>
+    </section>
+
+    <section id="skills">
+      <div class="wrap"><h2>Skills</h2><p>Hover to read. Press and drag to move a bubble.</p><div class="arena"><div class="slot"><button class="bubble" type="button">Programming<span>Python, Pandas, C, JAVA.....</span></button></div><div class="slot"><button class="bubble" type="button">Data<span>PostgreSQL, MySQL..</span></button></div><div class="slot"><button class="bubble" type="button">Web<span>HTML, CSS, JavaScript, React...</span></button></div><div class="slot"><button class="bubble" type="button">Tools<span>Git, Claude....</span></button></div></div></div>
+    </section>
+
+    <section id="projects" class="pinned" style="--n:3">
+      <div class="pin"><div class="wrap"><h2>Projects</h2><div class="deck">
+<article class="card" tabindex="0"><div class="photo-box"><span></span><img loading="lazy" decoding="async" src="image/project1.webp" alt="Screenshot of project 1" onerror="this.remove()"></div><div><h3>AI Packaged Commodity Compliance Checker</h3><p>Smart India Hackathon entry (SIH26034). [Under Construction]</p><ul class="tags"><li>Programming</li></ul><a class="btn" href="https://github.com/VibhanshuChouhan" target="_blank" rel="noopener">GitHub</a></div></article>
+<article class="card" tabindex="0"><div class="photo-box"><span></span><img loading="lazy" decoding="async" src="image/ipl.webp" alt="Screenshot of project 2" onerror="this.remove()"></div><div><h3>IPL Analysis</h3><p>Analysis of IPL data using Python and Pandas.</p><ul class="tags"><li>Programming</li></ul><a class="btn" href="https://github.com/VibhanshuChouhan/IPL-Analysis" target="_blank" rel="noopener">GitHub</a></div></article>
+<article class="card" tabindex="0"><div class="photo-box"><span></span><img loading="lazy" decoding="async" src="image/pythonc.webp" alt="Screenshot of project 3" onerror="this.remove()"></div><div><h3>Python Learning</h3><p>Personal projects to learn Python programming.</p><ul class="tags"><li>Programming</li></ul><a class="btn" href="https://github.com/VibhanshuChouhan/python_learning" target="_blank" rel="noopener">GitHub</a></div></article>
+      </div></div></div>
+      <b class="step"></b><b class="step"></b><b class="step"></b>
+    </section>
+
+    <section id="journey" class="pinned" style="--n:4">
+      <div class="pin"><div class="wrap"><h2>My journey</h2><div class="climb">
+        <svg viewBox="0 0 600 420" role="img" aria-label="A climber walking up a mountain">
+          <path d="M0 400 L150 260 L220 300 L450 40 L600 400 Z" fill="#14070a" stroke="#d5142b" stroke-width="2"/>
+          <path d="M415 80 L450 40 L472 92 L450 80 L438 96 Z" fill="#fff"/>
+          <path d="M60 385 L170 305 L280 240 L365 150 L450 40" fill="none" stroke="#ff5a67" stroke-width="4" stroke-dasharray="8 10"/>
+          <g fill="#fff"><circle cx="170" cy="305" r="7"/><circle cx="280" cy="240" r="7"/><circle cx="365" cy="150" r="7"/></g>
+          <path d="M450 40 V5 L485 15 L450 24" fill="#d5142b" stroke="#fff"/>
+          <g id="climber" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none">
+            <circle cx="0" cy="-48" r="9" fill="#ff5a67"/><path d="M0 -39 L0 -18 M0 -33 L14 -24 L20 0 M0 -33 L-12 -24"/>
+            <path class="leg" d="M0 -18 L-10 0"/><path class="leg two" d="M0 -18 L10 0"/>
+          </g>
+        </svg>
+        <div class="road"><div class="nums"><button>1</button><button>2</button><button>3</button><button>4</button></div><div class="stops">
+          <article class="card"><h3>School</h3><p>C.M Rise Govt School</p>Mathematics, Science</article>
+          <article class="card"><h3>B.Tech, CSE (Data Science)</h3><p>Samrat Ashok Institute of Technology, Vidisha(2026-30)</p></article>
+          <article class="card"><h3>Learning now</h3><p>Advance Python, Machine Learning, Backend Development</p></article>
+          <article class="card"><h3>The Peak: Future goals</h3><p id="goal" data-text="Want to be a master of Data."></p></article>
+        </div></div>
+      </div></div></div>
+      <b class="step"></b><b class="step"></b><b class="step"></b><b class="step"></b>
+    </section>
+
+    <section id="contact">
+      <div class="screen">
+        <div class="wrap center">
+          <h2>Let’s connect</h2>
+          <p class="lead">Have a project in mind? Let’s build something meaningful together.</p>
+          <div class="contacts">
+          <a class="card" href="mailto:bhanuchouhan286@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <h3>Email</h3><p>Questions, ideas or opportunities.</p><small>bhanuchouhan286@gmail.com </small><b>Send an email</b>
+          </a>
+          <a class="card" href="https://github.com/VibhanshuChouhan" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></svg>
+            <h3>GitHub</h3><p>See my code and what I am building.</p><small>github.com/VibhanshuChouhan </small><b>Visit profile</b>
+          </a>
+          <a class="card" href="https://www.linkedin.com/in/vibhanshu-chouhan-a86384450/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.5v.1M12 17v-6m0 3c0-4 5-4 5 0v3"/></svg>
+            <h3>LinkedIn</h3><p>Connect with me professionally.</p><small>linkedin.com/in/vibhanshuchouhan</small><b>Visit profile</b>
+          </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
